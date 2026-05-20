@@ -1,6 +1,6 @@
 Introduction
 
-My name is Rupesh Dharikar, and I am currently based in Delhi. I completed my B.Tech from Skyline Institute of Engineering and Technology in 2020. I have around 3.5 years of experience as a Software Test Engineer, working in both Manual and Automation Testing.
+My name is Rupesh Dharikar and I am currently based in Delhi. I completed my B.Tech from Skyline Institute of Engineering and Technology in 2020. I have around 3.5 years of experience as a Software Test Engineer, working in both Manual and Automation Testing.
 
 2. Currently, I am working with Appsquadz Software Private Limited, where I have been working for about 1.5 years. During this time, I worked on the Waves OTT platform project for about 1 year and 2 months, where the client is Prasar Bharati.
 
@@ -10,5 +10,4 @@ My name is Rupesh Dharikar, and I am currently based in Delhi. I completed my B.
 5. I performed API testing using Swagger UI to validate API responses, status codes, and data.
 
 6. Apart from this, I also worked on an internal project called CloudBuddy for around 6 months, which is a billing management system for Appsquadz clients.  In this project, I performed API testing using Postman to validate billing APIs and data responses. The purpose of this project was to automate the billing process for clients using AWS services, which was previously handled manually.
-
 7. Overall, my focus has always been on ensuring product quality by identifying defects early, improving test coverage, and collaborating with the development team to deliver a stable product.
