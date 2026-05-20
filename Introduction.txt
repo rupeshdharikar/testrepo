@@ -1,5 +1,5 @@
 Introduction
-
+++++++++++
 My name is Rupesh Dharikar and I am currently based in Delhi. I completed my B.Tech from Skyline Institute of Engineering and Technology in 2020. I have around 3.5 years of experience as a Software Test Engineer, working in both Manual and Automation Testing.
 2. Currently, I am working with Appsquadz Software Private Limited, where I have been working for about 1.5 years. During this time, I worked on the Waves OTT platform project for about 1 year and 2 months, where the client is Prasar Bharati.
 3. In my current role, my responsibilities include understanding business requirements, preparing test cases, executing test cases, and reporting defects using ClickUp. I also coordinate with developers and the team to ensure that defects are resolved properly and the application works as expected.
